@@ -1,0 +1,7 @@
+<resources>
+    <color name="background">#0A0E0C</color>
+    <color name="green">#2BE08F</color>
+    <style name="Theme.GymSync" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>
